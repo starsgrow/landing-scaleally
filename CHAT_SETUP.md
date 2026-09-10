@@ -131,7 +131,7 @@ npm run preview      # Vista previa de producción
 
 Para ayuda adicional:
 - WhatsApp: +57 301-569-9864
-- Email: [tu-email@scaleally.com]
+- Email: miguel.rodriguez@scaleally.pro
 
 ---
 
