@@ -4,7 +4,7 @@ import tailwind from '@astrojs/tailwind';
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://scaleally.co',
+  site: 'https://www.scaleally.pro',
   integrations: [tailwind()],
   server: {
     host: true,
